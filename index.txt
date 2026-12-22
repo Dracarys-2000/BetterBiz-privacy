@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BetterBiz privacy policy</title>
+<style>
+body{margin:0;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#0f172a;background:#fff}
+header{background:#1D4ED8;color:#fff;padding:32px 20px}
+header h1{margin:0 0 4px;font-size:30px}
+main{max-width:760px;margin:0 auto;padding:12px 20px 48px}
+h2{font-size:20px;margin-top:32px;color:#1e3a8a}
+table{border-collapse:collapse;width:100%;font-size:15px}
+td,th{border:1px solid #cbd5e1;padding:8px;text-align:left;vertical-align:top}
+.box{background:#eff6ff;border:1px solid #bfdbfe;border-radius:10px;padding:14px 16px}
+</style>
+</head>
+<body>
+<header><h1>BetterBiz privacy policy</h1><div>Last updated: 22 December 2026</div></header>
+<main>
+<p>This policy explains what the BetterBiz app ("BetterBiz", "the app") does with information. BetterBiz is made by Dracarys ("we", "us"). If you have a question, write to <a href="mailto:dracaryisthebest@gmail.com">dracaryisthebest@gmail.com</a>.</p>
+
+<h2>In short</h2>
+<ul>
+<li>Your shop's records are saved on your phone and work without internet.</li>
+<li>If you turn on cloud sync, your shop's records are also stored in our cloud database (hosted by Supabase) so your other phones and staff can see them.</li>
+<li>Premium AI features send the question or bill photo you choose, through our cloud, to Google's Gemini AI to get an answer.</li>
+<li>The free version shows ads from Google AdMob, which uses your device's advertising ID.</li>
+<li>We do not sell your information. You can delete your account and cloud data at any time.</li>
+</ul>
+
+<h2>Information the app keeps</h2>
+<p>You enter your shop's information yourself. It can include: products, prices and stock; sales; supplier names, phone numbers, bills, payments and cheques; expenses; cash entries; bank account labels; employees' names, phone numbers, pay, working hours and attendance times; customers' names and phone numbers; and messages between the shop's owners and employees.</p>
+<p><b>On your phone.</b> All of this is saved in the app's storage on your phone. It stays there until you delete it or uninstall the app.</p>
+<p><b>In the cloud (optional).</b> If you create a BetterBiz account and turn on cloud sync, the information above, your email address and your shop membership are stored in our cloud database, run by Supabase on our behalf. Only people you add to your shop (owners, managers, cashiers, staff and employees' own phones) can see the shop's records, and employees see only their own pay, attendance and messages. Phones that join a shop by QR code get an account without an email address.</p>
+
+<h2>AI features (Premium)</h2>
+<p>When you ask the AI assistant a question, the app sends your question and a summary of your shop's records (for example sales totals, stock, money owed, and staff and customer names) to our cloud, which passes it to Google's Gemini service and returns the answer. When you scan a supplier bill, the photo goes the same way so Gemini can read it. This only happens when you use these features. We use Gemini's paid service, and Google's terms for it say this content isn't used to improve Google's products: <a href="https://ai.google.dev/gemini-api/terms">Gemini API terms</a>. Our cloud does not keep your questions, answers or photos. It keeps only a running total of how much AI each Premium account used this month, to apply the monthly limit.</p>
+<p>When you talk to the assistant, your phone's speech recognition service (usually Google's) turns your voice into text. The app receives only the text, not the recording.</p>
+
+<h2>Ads (free version)</h2>
+<p>The free version shows ads from Google AdMob. AdMob may collect your device's advertising ID, approximate location from your IP address, and information about how ads are shown and tapped, to show and measure ads and prevent fraud. Where the law requires it, the app asks for your consent first. You can reset or delete your advertising ID in your phone's settings. Premium has no ads. See <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from apps that use its services</a>.</p>
+
+<h2>Purchases</h2>
+<p>Premium is sold through Google Play. Google handles the payment; we never see your card details. To turn on Premium AI, the app sends your subscription's purchase token to our cloud, which asks Google Play whether it is active and keeps the token, its status and end date with your account. If you are a manager of a shop whose owner has Premium, you can use the AI too.</p>
+
+<h2>Camera, microphone and notifications</h2>
+<p>The camera is used to scan attendance QR codes and photograph supplier bills. The microphone is used only while you speak to the AI assistant. Notifications are used for cheque, bill, salary and low-stock reminders; they are created on your phone.</p>
+
+<h2>Sharing</h2>
+<p>We do not sell or rent your information. It is shared only with the services above (Supabase for cloud storage and our cloud functions, Google for AI, ads and purchases), and with the people you choose, for example when you share a report on WhatsApp.</p>
+
+<h2>Security</h2>
+<p>Information sent between the app and our services is encrypted in transit (HTTPS). Cloud access is limited by database rules so that each person sees only the shops they belong to.</p>
+
+<h2 id="delete">Deleting your account and data</h2>
+<div class="box">
+<p><b>In the app:</b> open More → Cloud sync and backup → Delete my account. Employees' phones: open your screen and tap Delete my account. This removes your sign-in and your shop memberships at once. Shops where you are the only owner are deleted from the cloud with all their records. Shops that have another owner stay, without you.</p>
+<p><b>Without the app:</b> email <a href="mailto:dracaryisthebest@gmail.com?subject=Delete%20my%20BetterBiz%20account">dracaryisthebest@gmail.com</a> from the email address of your account, with the subject "Delete my BetterBiz account". We delete it within 30 days and reply when it is done.</p>
+<p>Records saved on your phone are removed when you uninstall the app or use More → Settings → Delete all data in the app. We keep no copy of deleted cloud data, except backups made by our hosting provider, which are overwritten within a short time.</p>
+</div>
+
+<h2>Children</h2>
+<p>BetterBiz is a business tool for adults and is not meant for children under 18.</p>
+
+<h2>Changes</h2>
+<p>If we change this policy, we will update the date at the top and, for important changes, tell you in the app.</p>
+</main>
+</body>
+</html>
